@@ -1,0 +1,45 @@
+#EXTM3U
+#EXTINF:-1, EVENTO 1
+http://190.92.10.66:4000/play/a001/index.m3u8
+#EXTINF:-1, LA 1
+https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr_576.m3u8
+#EXTINF:-1, EVENTO 2
+https://d13.epicquesthero.com:999/hls/wsmkmlfeed56.m3u8?md5=_twvwLAql1DmExLzdpu2_w&expires=1761412451
+#EXTINF:-1, EVENTO 3
+https://dreoap.6522236688.shop:8443/hls/rg3tryq.m3u8?s=0k4Mj_ZKz1B4NcQVORZxVw&e=1761427015
+#EXTINF:-1, EVENTO 4
+https://d11.epicquesthero.com:999/hls/disneyplus2.m3u8?md5=nTqPbn_-Oe_cixBSVkN-6w&expires=1761412417
+#EXTINF:-1, EVENTO 5
+https://99a1.crackstreamslivehd.com/espn2/tracks-v1a1/mono.m3u8?ip=201.220.137.225&token=274afe2e88be02418a1ff644175cdd75ab1ebd7e-f1-1761450577-1761396577
+#EXTINF:-1, EVENTO 6
+https://d8.merichunidya.com:1686/hls/capodeportes3.m3u8?md5=F8p7a6IT0Gx6I5Kpo0E5uA&expires=1761412857
+#EXTINF:-1, EVENTO 7
+https://d4.merichunidya.com:1686/hls/capodeportes2.m3u8?md5=0pxVF7MTQ4ei8Nt_-41nbg&expires=1760494863
+#EXTINF:-1, EVENTO 8
+https://54b3.futebol12.nexus/disney12/tracks-v1a1/mono.ts.m3u8?token=hsIbWJKWpIyrIzclDRUnNGzBDCTgNKjkTcQHnuQwINLMUCBQBu
+#EXTINF:-1, EVENTO 9
+https://98ca2.crackstreamslivehd.com/dsports/tracks-v1a1/mono.m3u8?ip=201.220.137.226&token=ac86e2f2d83bdd22f3c140ae59f9b367ad4cd904-9e-1760538547-1760484547
+#EXTINF:-1, EVENTO 10
+https://broadcasthub.click/hls/gOuGiElF89eD/index.m3u8?st=r66TNWlpFFHGtYra1CWJqg&e=1759443500
+#EXTINF:-1, LA 1
+https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr_576.m3u8
+#EXTINF:-1, EVENTO 11
+https://d6.merichunidya.com:1686/hls/wsmkmlfeed156.m3u8?md5=QlftorJgT51w0ceV9snSDg&expires=1760501183
+#EXTINF:-1, EVENTO 12
+https://agvyby.fubohd.com/espnmx/mono.m3u8?token=27bdea852f107133dde7d99d137d589a5118e504-42-1759532373-1759514373
+#EXTINF:-1, EVENTO 13
+https://a2vlca.fubohd.com/foxsportsmx/mono.m3u8?token=673e8ad756dbe25b1c7d518b574d56d8d04c761c-d7-1759532451-1759514451
+#EXTINF:-1, EVENTO 14
+https://d1.merichunidya.com:1686/hls/wsmkmlfeed69.m3u8?md5=x0k9OK6fluWCGMbOdcVxwg&expires=1759522962
+
+
+
+
+
+
+
+
+
+
+
+
